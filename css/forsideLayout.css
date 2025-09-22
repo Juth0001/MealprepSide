@@ -1,0 +1,302 @@
+@media (max-width: 768px){
+    body{
+        header{
+            section:nth-of-type(1){
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr 1fr;
+                grid-template-rows: 2;
+
+                div:first-child{
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    justify-self: end;
+                }
+                div:nth-of-type(2){
+                    grid-column: 2/3;
+                    grid-row: 2/3;
+                    justify-self: start;
+                }
+            }
+
+            nav{
+
+                ul{
+                    
+                    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+                    align-items: first baseline;
+                    flex-direction: column;
+                    }
+            }
+        } 
+
+        main{
+            section{
+                background-image: url(../hjemmesidebilleder/Preparepreperations.webp);
+                background-size: contain; 
+                background-position: center; 
+                background-repeat: round;
+
+                div:first-child{
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    padding-top: 8%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(2){
+                    grid-column: 1/2;
+                    grid-row: 2/3;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(3){
+                    grid-column: 1/2;
+                    grid-row: 3/4;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(4){
+                    grid-column: 1/2;
+                    grid-row: 4/5;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                
+            }
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-evenly;
+            margin: 0;
+            padding: 0;
+            flex-basis: 60%;
+        }
+    }
+}
+        
+    
+
+
+
+@media (min-width: 768px){
+    body{
+        header{
+            section:nth-of-type(1){
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr 1fr;
+                grid-template-rows: 2;
+
+                div:first-child{
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    justify-self: end;
+                }
+                div:nth-of-type(2){
+                    grid-column: 2/3;
+                    grid-row: 2/3;
+                    justify-self: start;
+                }
+            }
+
+            nav{
+                ul{
+                    
+                    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+                    align-items: first baseline;
+                    flex-direction: column;
+                    }
+                }
+        }
+
+        main{
+            section{
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                background-image: url(../hjemmesidebilleder/Preparepreperations.webp);
+                background-size: contain; 
+                background-position: right; 
+                background-repeat: no-repeat;
+                
+
+                div:nth-of-type(1){
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    padding-top: 8%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(2){
+                    grid-column: 1/2;
+                    grid-row: 2/3;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(3){
+                    grid-column: 1/2;
+                    grid-row: 3/4;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                div:nth-of-type(4){
+                    grid-column: 1/2;
+                    grid-row: 4/5;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin: 5%;
+                }
+                
+                
+            }
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-evenly;
+            margin: 0;
+            padding: 0;
+            flex-basis: 60%;
+        }
+    }
+}
+    
+
+
+
+
+@media (min-width: 1025px){
+    body{
+        header{
+            section:nth-of-type(1){
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr 1fr;
+                grid-template-rows: 2;
+
+                div:first-child{
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    justify-self: end;
+                }
+                div:nth-of-type(2){
+                    grid-column: 2/3;
+                    grid-row: 2/3;
+                    justify-self: start;
+                }
+            }
+
+            nav{
+                ul{
+                    
+                    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+                    align-items: first baseline;
+                    flex-direction: column;
+                    }
+                }
+            }
+        
+
+        main{
+            section{
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                background-image: url(../hjemmesidebilleder/Preparepreperations.webp);
+                background-size: contain; 
+                background-position: right; 
+                background-repeat: no-repeat;
+
+                div:first-child{
+                    grid-column: 1/2;
+                    grid-row: 1/2;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 5%;
+                    padding-left: 5%;
+                    margin-top: 2%;
+                    margin-right: 5%;
+                    margin-bottom: 0%;
+                    margin-left: 2%;
+                }
+                div:nth-of-type(2){
+                    grid-column: 1/2;
+                    grid-row: 2/3;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin-top: 2%;
+                    margin-right: 5%;
+                    margin-bottom: 5%;
+                    margin-left: 2%;
+                }
+                div:nth-of-type(3){
+                    grid-column: 1/2;
+                    grid-row: 3/4;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin-top: 2%;
+                    margin-right: 5%;
+                    margin-bottom: 5%;
+                    margin-left: 2%;
+                }
+                div:nth-of-type(4){
+                    grid-column: 1/2;
+                    grid-row: 4/5;
+                    padding-top: 2%;
+                    padding-right: 5%;
+                    padding-bottom: 0%;
+                    padding-left: 5%;
+                    margin-top: 2%;
+                    margin-right: 5%;
+                    margin-bottom: 5%;
+                    margin-left: 2%;
+                }
+                
+                
+            }
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-evenly;
+            margin: 0;
+            padding: 0;
+            flex-basis: 60%;
+        }
+    }
+    
+}

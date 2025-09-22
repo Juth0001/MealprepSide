@@ -1,0 +1,125 @@
+body{
+    background-color: #EEE5DE;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #625b57;
+
+    h1, h2, h3, h4, h5, p{
+        text-align: center;
+    }
+    header{
+    margin-bottom: 0em;}
+    nav{
+        background-color: #DACFC7;
+        color: #746c67;
+    }
+    .burger-menu {
+        font-size: 2rem;
+        cursor: pointer;
+        display: none;
+        width: 100%;
+      }
+      #burger-toggle {
+        display: none;
+      }
+      footer{
+        background-color: #DACFC7;
+        color: #746c67;
+    }
+    
+    @media (max-width: 768px){
+            /* vis burger icon i mobile view */
+            .burger-menu {
+              display: block;
+            }
+          
+            /* skjul menuen */
+            nav ul {
+              display: none;
+              position: absolute;
+              background: #DACFC7;
+              color: #746c67;
+              width: calc(100% - 5px); /* bredden er 100% minus højre/venstre padding */
+            }
+          
+            /* vis menu når checkbox er checked */
+            #burger-toggle:checked + label + nav ul {
+              display: block;
+            }
+          
+            nav a {
+              padding: 3px 0 4px 5px; /* Juster efter hvor høje menupunkterne skal være */
+              /* padding-left: calc(5px + 2em); */
+              /* margin-left: -2em; */
+              line-height: 2.5em;
+              width: 100%;
+              display: inline-block;
+              background: #DACFC7;
+              color: #746c67;
+            }
+    }
+    @media (min-width: 768px){
+          /* vis burger icon i mobile view */
+          .burger-menu {
+            display: block;
+          }
+        
+          /* skjul menuen */
+          nav ul {
+            display: none;
+            position: absolute;
+            background: #DACFC7;
+              color: #746c67;
+            width: calc(100% - 5px); /* bredden er 100% minus højre/venstre padding */
+          }
+        
+          /* vis menu når checkbox er checked */
+          #burger-toggle:checked + label + nav ul {
+            display: block;
+          }
+        
+          nav a {
+            padding: 3px 0 4px 5px; /* Juster efter hvor høje menupunkterne skal være */
+            /* padding-left: calc(5px + 2em); */
+            /* margin-left: -2em; */
+            line-height: 2.5em;
+            width: 100%;
+            display: inline-block;
+            background: #DACFC7;
+              color: #746c67;
+          }
+    }
+    @media (min-width: 1025px){
+          /* vis burger icon i mobile view */
+          .burger-menu {
+            display: block;
+          }
+          
+        
+          /* skjul menuen */
+          nav ul {
+            display: none;
+            position: absolute;
+            background: #DACFC7;
+              color: #746c67;
+            width: calc(100% - 5px); /* bredden er 100% minus højre/venstre padding */
+            
+          }
+        
+          /* vis menu når checkbox er checked */
+          #burger-toggle:checked + label + nav ul {
+            display: block;
+          }
+        
+          nav a {
+            padding: 3px 0 4px 5px; /* Juster efter hvor høje menupunkterne skal være */
+            /* padding-left: calc(5px + 2em); */
+            /* margin-left: -2em; */
+            line-height: 2.5em;
+            width: 100%;
+            display: inline-block;
+            background: #DACFC7;
+              color: #746c67;
+          }
+    }
+
+}
